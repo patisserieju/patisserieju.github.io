@@ -1,0 +1,160 @@
+<!doctype html>
+<!--
+  파티세리 주 리뷰 이벤트 페이지
+  선물 이름을 바꾸려면: 이 파일에서 "마들렌" 글자를 찾아 원하는 이름으로 바꾸면 돼요.
+  이벤트를 끝내려면: 아래 <body class="on"> 를 <body class="off"> 로 바꾸면 "이벤트가 끝났어요" 안내가 나와요.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>리뷰 이벤트 · 파티세리 주 | PÂTISSERIE JU</title>
+<meta name="description" content="파티세리 주에서 네이버 영수증 리뷰를 남겨 주시면 마들렌을 하나 드려요. 별점과 내용은 자유예요.">
+<meta name="theme-color" content="#F6F4F0">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="파티세리 주 리뷰 이벤트">
+<meta property="og:description" content="네이버 영수증 리뷰를 남겨 주시면 마들렌을 하나 드려요.">
+<meta property="og:url" content="https://patisserieju.github.io/review/">
+<meta property="og:image" content="https://patisserieju.github.io/og-review.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+:root{--bg:#F6F4F0;--paper:#fff;--ink:#24272A;--sub:#6E7276;--brand:#9A8571;--deep:#2B2F33;--line:#E5E2DC;--nv:#03C75A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#E9E6E1;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;line-height:1.6}
+img{display:block;width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 60px rgba(43,47,51,.12);padding-bottom:40px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 6px}
+.mark b{display:block;font:600 18px/1 "Cormorant Garamond",serif;letter-spacing:.2em}
+.mark i{display:block;font-weight:500;font-size:8.5px;line-height:1;letter-spacing:.28em;margin-top:5px;font-style:normal;color:var(--sub)}
+.top a{font-size:12.5px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:var(--paper)}
+
+.hero{margin:12px 16px 0;border-radius:20px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.hero .ph{position:relative;aspect-ratio:900/640;overflow:hidden;background:#E4E3E0}
+.hero .ph img{height:100%;object-fit:cover;object-position:50% 62%}
+.tag{position:absolute;left:14px;top:14px;background:rgba(255,253,249,.94);color:var(--deep);font:600 11px/1 "Cormorant Garamond",serif;letter-spacing:.28em;padding:7px 10px 6px;border-radius:99px}
+.hero .tx{padding:20px 20px 22px}
+h1{font:600 25px/1.4 "Noto Serif KR",serif;letter-spacing:-.03em}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--sub);font-size:14.5px;margin-top:8px}
+
+.cta{display:flex;align-items:center;justify-content:center;gap:9px;height:58px;margin:18px 16px 0;border-radius:15px;background:var(--nv);color:#fff;font-weight:800;font-size:17px;box-shadow:0 6px 18px rgba(3,199,90,.25)}
+.cta svg{width:22px;height:22px}
+.cta-sub{text-align:center;font-size:12.5px;color:var(--sub);margin-top:8px}
+
+section{padding:30px 16px 0}
+.eyebrow{font:600 12px/1 "Cormorant Garamond",serif;letter-spacing:.3em;color:var(--brand);text-transform:uppercase;padding-left:4px}
+h2{font:600 21px/1.4 "Noto Serif KR",serif;margin:8px 0 14px 4px;letter-spacing:-.025em}
+ol{list-style:none;display:grid;gap:10px}
+.step{display:flex;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 16px 17px}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px;margin-top:1px}
+.step b{display:block;font-size:16px;line-height:1.45}
+.step p{font-size:13.5px;color:var(--sub);margin-top:4px}
+.step .btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;height:40px;padding:0 14px;border-radius:11px;background:var(--nv);color:#fff;font-weight:800;font-size:14px}
+.copybox{margin-top:10px;display:flex;align-items:center;gap:8px;background:#F3F1EC;border:1px dashed #CFC6BA;border-radius:12px;padding:10px 10px 10px 13px}
+.copybox span{flex:1;font-weight:700;font-size:14.5px;color:var(--ink)}
+.copybox button{flex:none;height:34px;padding:0 13px;border-radius:9px;background:var(--deep);color:#fff;font-size:13px;font-weight:800}
+.copybox button.done{background:var(--nv)}
+.why{font-size:12px!important;margin-top:7px!important}
+
+.note{margin:0 16px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.note li{list-style:none;position:relative;padding-left:14px;font-size:13.5px;color:#44484C;margin-top:6px}
+.note li:first-child{margin-top:0}
+.note li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--brand)}
+
+.links{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:22px 16px 0}
+.links a{display:flex;align-items:center;justify-content:center;height:48px;border-radius:13px;background:var(--paper);border:1px solid var(--line);font-weight:700;font-size:14px}
+.foot{text-align:center;margin-top:26px;font-size:12px;color:var(--sub)}
+.foot b{display:block;font:600 14px/1 "Cormorant Garamond",serif;letter-spacing:.16em;color:var(--ink);margin-bottom:6px}
+
+.endmsg{display:none;margin:18px 16px 0;background:var(--deep);color:#fff;border-radius:15px;padding:16px 18px;font-size:14.5px;text-align:center}
+body.off .endmsg{display:block}
+body.off .cta,body.off .cta-sub,body.off #how,body.off #note{display:none}
+</style>
+</head>
+<body class="on">
+<div class="wrap">
+  <header class="top">
+    <div class="mark"><b>PÂTISSERIE JU</b><i>FRENCH PASTRY ATELIER</i></div>
+    <a href="../">오시는 길</a>
+  </header>
+
+  <div class="hero">
+    <div class="ph"><img src="../img/madeleine.jpg" alt="파티세리 주 클래식 마들렌" width="900" height="726"><span class="tag">REVIEW EVENT</span></div>
+    <div class="tx">
+      <h1>네이버 리뷰 남겨 주시면<br><em>마들렌</em>을 하나 드려요</h1>
+      <p class="lead">오늘 드신 디저트와 커피, 느끼신 그대로 적어 주세요. 별점과 내용은 자유예요.</p>
+    </div>
+  </div>
+
+  <div class="endmsg">리뷰 이벤트가 끝났어요. 그래도 남겨 주시는 리뷰는 하나하나 다 읽어요. 고맙습니다.</div>
+
+  <a class="cta" href="https://m.place.naver.com/my/checkin" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+    영수증으로 리뷰 쓰기
+  </a>
+  <p class="cta-sub">네이버 로그인 후 영수증을 찍으면 바로 써져요</p>
+
+  <section id="how">
+    <p class="eyebrow">How to</p>
+    <h2>이렇게 하시면 돼요</h2>
+    <ol>
+      <li class="step"><span class="num">1</span><div>
+        <b>결제하고 받은 영수증을 준비해 주세요</b>
+        <p>종이 영수증이 없으면 카드 결제내역으로도 인증할 수 있어요.</p>
+      </div></li>
+      <li class="step"><span class="num">2</span><div>
+        <b>네이버에서 영수증을 찍어 주세요</b>
+        <p>버튼을 누르고 '영수증'을 고른 뒤 사진을 찍으면, 파티세리 주 리뷰 쓰기 화면으로 넘어가요.</p>
+        <a class="btn" href="https://m.place.naver.com/my/checkin" target="_blank" rel="noopener">영수증 찍으러 가기</a>
+      </div></li>
+      <li class="step"><span class="num">3</span><div>
+        <b>리뷰 첫 줄에 이 문장을 넣어 주세요</b>
+        <div class="copybox"><span id="disc">리뷰 이벤트로 마들렌을 받았어요.</span><button type="button" id="copyBtn">복사</button></div>
+        <p class="why">혜택을 받고 쓴 리뷰는 그 사실을 밝혀야 해서 부탁드려요. 이 한 줄이 없으면 리뷰가 가려질 수 있어요.</p>
+      </div></li>
+      <li class="step"><span class="num">4</span><div>
+        <b>등록 완료 화면을 카운터에 보여 주세요</b>
+        <p>마들렌을 바로 챙겨 드릴게요. 별점과 내용은 따로 확인하지 않아요.</p>
+      </div></li>
+    </ol>
+  </section>
+
+  <section id="note">
+    <p class="eyebrow">Note</p>
+    <h2>알아 두세요</h2>
+  </section>
+  <ul class="note" id="note2">
+    <li>별점이나 칭찬을 부탁드리지 않아요. 아쉬운 점도 솔직하게 남겨 주세요.</li>
+    <li>매장에 다녀가신 분이 본인 휴대폰으로 직접 써 주세요.</li>
+    <li>이벤트 내용은 매장 사정에 따라 바뀌거나 끝날 수 있어요.</li>
+  </ul>
+
+  <div class="links">
+    <a href="https://m.place.naver.com/restaurant/3938667078/review/visitor" target="_blank" rel="noopener">다른 손님 리뷰 보기</a>
+    <a href="../">오시는 길 보기</a>
+  </div>
+
+  <div class="foot"><b>PÂTISSERIE JU</b>제주 제주시 조천읍 조함해안로 82 · 10:30~19:00 · 화요일 휴무</div>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('copyBtn'),t=document.getElementById('disc').textContent;
+  function ok(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1800)}
+  b.addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}
+    function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(a)}
+  });
+  if(document.body.classList.contains('off')){var n=document.getElementById('note2');if(n)n.style.display='none'}
+})();
+</script>
+</body>
+</html>
