@@ -134,6 +134,12 @@ h2{font:600 23px/1.38 "Noto Serif KR",serif;margin-top:9px;letter-spacing:-.025e
 .quotes .q{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:13px 15px;color:#44484C}
 .quotes .q cite{color:var(--sub);opacity:1}
 
+/* atelier */
+.make{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:17px}
+.make video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:15px;background:#D9D5CE}
+.ings{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.ings img{aspect-ratio:1;object-fit:cover;border-radius:11px}
+
 /* reviews */
 .score{display:flex;align-items:flex-end;gap:12px;margin-top:15px}
 .score b{font:600 58px/0.9 "Cormorant Garamond",serif;color:var(--deep)}
@@ -222,7 +228,82 @@ footer small{display:block;margin-top:22px;font-size:11px;opacity:.5;line-height
   </div>
 </section>
 
-<section>
+<section id="view">
+  <div class="eyebrow serif">Ocean view</div>
+  <h2>통창 가득 들어오는 오션뷰</h2>
+  <p class="lead">돌담 너머로 조천 바다가 통창 가득 들어와요. 날이 좋으면 루프탑에 올라가 바닷바람을 맞아도 좋아요.</p>
+  <div class="duo"><img src="img/biz11.jpg" alt="통창 가득한 바다와 창가 좌석" loading="lazy"><img src="img/biz02.jpg" alt="루프탑 테라스에서 보이는 풍경" loading="lazy"></div>
+  <div class="quotes">
+    <div class="q">“통창으로 보이는 바다와 파도뷰가 기가 막힙니다.”<cite>민원** 님</cite></div>
+    <div class="q">“오션뷰에 통창이라 제주의 분위기를 느끼기도 좋아요.”<cite>Mar** 님</cite></div>
+    <div class="q">“2층 바다뷰가 너무 좋아요~~~”<cite>han** 님</cite></div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="eyebrow serif">Signature</div>
+  <h2>제주의 재료로 만든 프랑스 과자</h2>
+  <p class="lead">메밀은 볶아서 구수한 향을 살리고, 제철 과일은 케이크 사이에 그대로 담아요.</p>
+  <div class="menu">
+    <figure><img src="img/m_paris.jpg" alt="메밀 파리브레스트" loading="lazy"><figcaption>메밀 파리브레스트<span>시그니처 · 11,000원</span></figcaption></figure>
+    <figure><img src="img/m_fraisier.jpg" alt="딸기 피스타치오 프레지에" loading="lazy"><figcaption>딸기 피스타치오 프레지에<span>12,000원</span></figcaption></figure>
+    <figure><img src="img/m_tart.jpg" alt="황금향 당근 타르트" loading="lazy"><figcaption>황금향 당근 타르트<span>10,000원</span></figcaption></figure>
+    <figure><img src="img/m_roll.jpg" alt="흑임자 롤케이크" loading="lazy"><figcaption>흑임자 롤케이크<span>9,500원</span></figcaption></figure>
+  </div>
+  <div class="note">인기 디저트는 오후 늦게 품절되기도 해요. 꼭 드시고 싶은 메뉴나 홀케이크는 인스타그램 DM으로 먼저 물어봐 주세요.</div>
+</section>
+
+<section id="atelier">
+  <div class="eyebrow serif">Atelier</div>
+  <h2>매장에서 직접 만들어요</h2>
+  <p class="lead">프랑스산 버터와 크림, 제주 당근과 황금향, 금실 딸기. 과일 콩포트와 시럽까지 매장에서 만들어요.</p>
+  <div class="make">
+    <video muted loop playsinline preload="none" poster="img/make_chef.jpg" aria-label="작업실에서 디저트를 만드는 모습"><source src="img/make_chef.mp4" type="video/mp4"></video>
+    <video muted loop playsinline preload="none" poster="img/make_berry.jpg" aria-label="볼에 담긴 손질한 딸기"><source src="img/make_berry.mp4" type="video/mp4"></video>
+  </div>
+  <div class="ings"><img src="img/ing_citrus.jpg" alt="껍질을 벗긴 감귤류 과일" loading="lazy"><img src="img/ing_carrot.jpg" alt="썰어 놓은 당근" loading="lazy"><img src="img/ing_herb.jpg" alt="상자에 담긴 식용 허브" loading="lazy"><img src="img/ing_syrup.jpg" alt="직접 만든 시럽 병" loading="lazy"></div>
+  <div class="quotes"><div class="q">“조금 더 시간이 걸리고 손이 많이 가더라도, 좋은 재료와 정직한 과정이 만들어내는 맛의 가치를 믿습니다.”<cite>파티세리 주 · 인스타그램 오픈 인사 글에서</cite></div></div>
+</section>
+
+<section id="reviews">
+  <div class="eyebrow serif">Reviews</div>
+  <h2>다녀간 분들이 남긴 말</h2>
+  <div class="score"><b class="serif">4.93</b><span>네이버 방문자 리뷰 292개<br>2026년 12월 27일 기준</span></div>
+  <div class="bars" id="bars"></div>
+</section>
+
+<section id="info">
+  <div class="eyebrow serif">Good to know</div>
+  <h2>오기 전에 알아 두세요</h2>
+  <dl class="info">
+    <div><dt>영업시간</dt><dd><b>10:30 – 19:00</b> (라스트오더 18:20)</dd></div>
+    <div><dt>쉬는 날</dt><dd>매주 화요일</dd></div>
+    <div><dt>주차</dt><dd>건물 바로 옆 주차장 · 무료</dd></div>
+    <div><dt>좌석</dt><dd>1층 · 2층 창가 · 단체석(8명까지) · 루프탑 공간</dd></div>
+    <div><dt>버스</dt><dd>조천만세동산 정류장에서 걸어서 약 10분(600m)</dd></div>
+    <div><dt>편의</dt><dd>포장 · 예약 · 와이파이 · 남녀 화장실 구분 · 지역화폐</dd></div>
+    <div><dt>예약 · 문의</dt><dd><a href="https://www.instagram.com/patisserieju_/" target="_blank" rel="noopener"><u>인스타그램 @patisserieju_</u></a> DM</dd></div>
+  </dl>
+  <ul class="tips">
+    <li data-n="1">바다는 2층 창가가 가장 잘 보여요. 2층이 꽉 차면 1층 통창 자리도 좋아요.</li>
+    <li data-n="2">2층은 계단으로 올라가요. 유모차가 있으면 1층 자리가 편해요.</li>
+    <li data-n="3">해 질 무렵의 바다를 보려면 라스트오더(18:20) 전에 오세요.</li>
+    </ul>
+</section>
+
+<div class="park" id="parking">
+  <div class="eyebrow serif">Parking</div>
+  <h2>주차 걱정 없이 오세요</h2>
+  <div class="facts"><div><b>무료</b>주차 요금</div><div><b>바로 옆</b>건물에서 주차장</div><div><b>8명</b>단체석 최대 인원</div></div>
+  <div class="how">
+    <div><b>제주시 · 공항 쪽에서</b> 건물이 오른쪽에 먼저 보여요. 건물을 지나자마자 오른쪽으로 들어가세요.</div>
+    <div><b>함덕 쪽에서</b> 주차장이 건물보다 먼저 나와요. 건물 바로 앞에서 왼쪽으로 들어가세요.</div>
+  </div>
+  <div class="q">“주차 공간도 넓어서 차를 가지고 방문하기에도 부담 없었습니다!”<cite>사랑** 님 · 네이버 방문자 리뷰</cite></div>
+  <div class="q">“주차장 바로 옆에 있어서 편함”<cite>jjh2** 님 · 네이버 방문자 리뷰</cite></div>
+</div>
+
+<section id="steps">
   <div class="eyebrow serif">Step by step</div>
   <h2>사진으로 따라오세요</h2>
 
@@ -279,74 +360,11 @@ footer small{display:block;margin-top:22px;font-size:11px;opacity:.5;line-height
   </div>
 </section>
 
-<div class="park" id="parking">
-  <div class="eyebrow serif">Parking</div>
-  <h2>주차 걱정 없이 오세요</h2>
-  <div class="facts"><div><b>무료</b>주차 요금</div><div><b>바로 옆</b>건물에서 주차장</div><div><b>8명</b>단체석 최대 인원</div></div>
-  <div class="how">
-    <div><b>제주시 · 공항 쪽에서</b> 건물이 오른쪽에 먼저 보여요. 건물을 지나자마자 오른쪽으로 들어가세요.</div>
-    <div><b>함덕 쪽에서</b> 주차장이 건물보다 먼저 나와요. 건물 바로 앞에서 왼쪽으로 들어가세요.</div>
-  </div>
-  <div class="q">“주차 공간도 넓어서 차를 가지고 방문하기에도 부담 없었습니다!”<cite>사랑** 님 · 네이버 방문자 리뷰</cite></div>
-  <div class="q">“주차장 바로 옆에 있어서 편함”<cite>jjh2** 님 · 네이버 방문자 리뷰</cite></div>
-</div>
-
-<section id="view">
-  <div class="eyebrow serif">Ocean view</div>
-  <h2>흐린 날에도 좋은 바다</h2>
-  <p class="lead">돌담 너머로 조천 바다가 통창 가득 들어와요. 날이 좋으면 루프탑에 올라가 바닷바람을 맞아도 좋아요.</p>
-  <div class="duo"><img src="img/biz11.jpg" alt="통창 가득한 바다와 창가 좌석" loading="lazy"><img src="img/biz02.jpg" alt="루프탑 테라스에서 보이는 풍경" loading="lazy"></div>
-  <div class="quotes">
-    <div class="q">“통창으로 보이는 바다와 파도뷰가 기가 막힙니다.”<cite>민원** 님</cite></div>
-    <div class="q">“창밖으로 돌담 너머 제주 바다가 탁 트이게 보여서, 흐린 날인데도 앉아 있기 참 좋았어요.”<cite>CH** 님</cite></div>
-    <div class="q">“해질무렵오면 뷰 미칠듯요! 오늘은 날씨가 흐렸지만 흐린대로 넘 멋있네요”<cite>라온** 님</cite></div>
-  </div>
-</section>
-
-<section id="reviews">
-  <div class="eyebrow serif">Reviews</div>
-  <h2>다녀간 분들이 남긴 말</h2>
-  <div class="score"><b class="serif">4.93</b><span>네이버 방문자 리뷰 292개<br>2026년 12월 27일 기준</span></div>
-  <div class="bars" id="bars"></div>
-</section>
-
-<section id="menu">
-  <div class="eyebrow serif">Signature</div>
-  <h2>제주의 재료로 만든 프랑스 과자</h2>
-  <p class="lead">메밀은 볶아서 구수한 향을 살리고, 제철 과일은 케이크 사이에 그대로 담아요.</p>
-  <div class="menu">
-    <figure><img src="img/m_paris.jpg" alt="메밀 파리브레스트" loading="lazy"><figcaption>메밀 파리브레스트<span>시그니처 · 11,000원</span></figcaption></figure>
-    <figure><img src="img/m_fraisier.jpg" alt="딸기 피스타치오 프레지에" loading="lazy"><figcaption>딸기 피스타치오 프레지에<span>12,000원</span></figcaption></figure>
-    <figure><img src="img/m_tart.jpg" alt="황금향 당근 타르트" loading="lazy"><figcaption>황금향 당근 타르트<span>10,000원</span></figcaption></figure>
-    <figure><img src="img/m_roll.jpg" alt="흑임자 롤케이크" loading="lazy"><figcaption>흑임자 롤케이크<span>9,500원</span></figcaption></figure>
-  </div>
-  <div class="note">인기 디저트는 오후 늦게 품절되기도 해요. 꼭 드시고 싶은 메뉴나 홀케이크는 인스타그램 DM으로 먼저 물어봐 주세요.</div>
-</section>
-
-<section id="info">
-  <div class="eyebrow serif">Good to know</div>
-  <h2>오기 전에 알아 두세요</h2>
-  <dl class="info">
-    <div><dt>영업시간</dt><dd><b>10:30 – 19:00</b> (라스트오더 18:20)</dd></div>
-    <div><dt>쉬는 날</dt><dd>매주 화요일</dd></div>
-    <div><dt>주차</dt><dd>건물 바로 옆 주차장 · 무료</dd></div>
-    <div><dt>좌석</dt><dd>1층 · 2층 창가 · 단체석(8명까지) · 루프탑 공간</dd></div>
-    <div><dt>버스</dt><dd>조천만세동산 정류장에서 걸어서 약 10분(600m)</dd></div>
-    <div><dt>편의</dt><dd>포장 · 예약 · 와이파이 · 남녀 화장실 구분 · 지역화폐</dd></div>
-    <div><dt>예약 · 문의</dt><dd><a href="https://www.instagram.com/patisserieju_/" target="_blank" rel="noopener"><u>인스타그램 @patisserieju_</u></a> DM</dd></div>
-  </dl>
-  <ul class="tips">
-    <li data-n="1">바다는 2층 창가가 가장 잘 보여요. 2층이 꽉 차면 1층 통창 자리도 좋아요.</li>
-    <li data-n="2">2층은 계단으로 올라가요. 유모차가 있으면 1층 자리가 편해요.</li>
-    <li data-n="3">해 질 무렵의 바다를 보려면 라스트오더(18:20) 전에 오세요.</li>
-    </ul>
-</section>
-
 <footer>
   <div class="mark"><b>PÂTISSERIE JU</b><i>FRENCH PASTRY ATELIER</i></div>
   <p>“주”는 제 이름의 마지막 글자이자<br>제주의 마지막 글자, 집을 뜻하는 ‘집 주’이기도 합니다.<br>좋아하는 사람을 집에 초대하듯 맞이할게요.</p>
   <a class="ig" href="https://www.instagram.com/patisserieju_/" target="_blank" rel="noopener">인스타그램 @patisserieju_</a>
-  <small>사진: 파티세리 주가 네이버 플레이스에 올린 사진 · 리뷰: 네이버 방문자 리뷰(2026-12-27)<br>지도 © OpenStreetMap contributors · OpenFreeMap</small>
+  <small>사진 · 영상: 파티세리 주가 네이버 플레이스와 인스타그램에 올린 것 · 리뷰: 네이버 방문자 리뷰(2026-12-27)<br>지도 © OpenStreetMap contributors · OpenFreeMap</small>
 </footer>
 
 <div class="dock">
@@ -385,6 +403,14 @@ $('#share').onclick = async () => {
 /* 리뷰 키워드 (네이버 방문자 리뷰, 참여 283명) */
 [['디저트가 맛있어요',215],['커피가 맛있어요',178],['뷰가 좋아요',141],['인테리어가 멋져요',135],['친절해요',118]]
   .forEach(([k,n]) => $('#bars').insertAdjacentHTML('beforeend',`<div class="barrow"><span>${k}</span><i><u style="width:${Math.round(n/215*100)}%"></u></i><em>${n}</em></div>`));
+
+/* 만드는 장면: 화면에 보일 때만 재생 */
+(function(){
+  const vs=[...document.querySelectorAll('.make video')]; if(!vs.length) return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches || !('IntersectionObserver' in window)){ vs.forEach(v=>v.controls=true); return; }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting){ const p=v.play(); if(p) p.catch(()=>{v.controls=true;}); } else v.pause(); }),{threshold:.4});
+  vs.forEach(v=>{ v.addEventListener('ended',()=>{v.currentTime=0;v.play().catch(()=>{});}); io.observe(v); });
+})();
 
 /* ---------- 3D 길 미리보기 ---------- */
 const HINT = {
